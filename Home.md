@@ -1,6 +1,6 @@
-_**Edoardo Cloriti 0000587067**_
-**PROGETTO**
-“WorkShiftManager”
+###  _**Edoardo Cloriti 0000587067**_
+# **PROGETTO**
+#“_**WorkShiftManager”**_
 Il progetto consiste nello sviluppare un'applicazione per la gestione delle ore lavorative dell'utente,
 impostando settimanalmente l'orario di lavoro, in automatico l'applicazione calcola le ore totali
 della settimana, le ore extra in base alle ore contrattuali e aggiorna le ore mensili mano a mano che
